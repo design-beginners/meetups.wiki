@@ -1,5 +1,7 @@
 # デザインビギナーズのKPT
 
+* [debeg第1回](https://github.com/design-beginners/meetups/wiki/debeg%E7%AC%AC1%E5%9B%9E)
+
 # HackDesign 読書会時代の記録
 
 * [第2回](https://github.com/reading-hack-design/meetups/wiki/%E7%AC%AC2%E5%9B%9E)
