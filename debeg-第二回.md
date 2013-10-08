@@ -1,3 +1,7 @@
+# 成果
+
+https://github.com/design-beginners/meetups/issues/4
+
 # 初めての人の感想
 
 * 無力感を味わえた。勉強意欲湧いた
