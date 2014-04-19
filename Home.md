@@ -1,6 +1,7 @@
 # デザインビギナーズのKPT
 
 * [[debeg第14回]]
+* [[debeg第13回]]
 * [[debeg第12回]]
 * [debeg第10回](https://github.com/design-beginners/meetups/wiki/debeg%E7%AC%AC10%E5%9B%9E)
 * [debeg第9回](https://github.com/design-beginners/meetups/wiki/debeg%E7%AC%AC9%E5%9B%9E)
